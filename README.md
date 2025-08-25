@@ -1,6 +1,4 @@
-# Gup: Android Realtime Chatting App Backend
 
-<a href="https://github.com/zeeshanali-k/Gup">Gup Android App Link</a>
 
 Technologies:
 <p>
